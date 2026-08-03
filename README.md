@@ -8,7 +8,7 @@ Simple Android daily checklist. Tick boxes, add notes, write 2 bullets, export P
 
 1. Download the APK on your Android phone (link above)
 2. Open it — allow "Install from unknown sources" if asked
-3. Done. No login, works offline
+3. Done. No login, works offline completely
 
 
 <img width="610" height="1299" alt="WhatsApp Image 2026-07-18 at 3 40 10 AM" src="https://github.com/user-attachments/assets/83af49c5-4518-413b-93fd-18066bd51b70" />
